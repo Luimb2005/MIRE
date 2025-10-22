@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Red Social</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="auth-container" id="authContainer">
+    <h1>Bienvenido a MiRed</h1>
+    <input type="email" id="email" placeholder="Correo electrónico">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button id="registerBtn">Registrarse</button>
+    <button id="loginBtn">Iniciar sesión</button>
+  </div>
+
+  <div class="app hidden" id="app">
+    <header>
+      <h2>MiRed Social</h2>
+      <button id="logoutBtn">Cerrar sesión</button>
+    </header>
+
+    <section class="create-post">
+      <textarea id="postInput" placeholder="¿Qué estás pensando?"></textarea>
+      <button id="postBtn">Publicar</button>
+    </section>
+
+    <section id="postsContainer"></section>
+  </div>
+
+</body>
+</html>
